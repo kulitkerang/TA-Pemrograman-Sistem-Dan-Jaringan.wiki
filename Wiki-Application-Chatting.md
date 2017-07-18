@@ -41,7 +41,7 @@
 * Membuat kerangka website (html) chatting oleh → yunita
   * source code bisa dilihat [disini](https://github.com/kulitkerang/TA-Pemrograman-Sistem-Dan-Jaringan/blob/master/index.html)
 * Membuat style website (css) chatting oleh → chandra
-  * source code bisa dilihat [disini](https://github.com/kulitkerang/TA-Pemrograman-Sistem-Dan-Jaringan/tree/master/css)
+  * source code bisa dilihat [disini](https://github.com/kulitkerang/TA-Pemrograman-Sistem-Dan-Jaringan/blob/master/css/style.css)
 ## 2.5 Membangun Server
 * Buat file index.js di dalam folder project “chat-psj” atau ketik perintah:
   * touch index.server
@@ -63,7 +63,7 @@
 4. Aufa Billah as Backend (NodeJS + Express)
 5. Taufiqul Hidayah as Backend (Express + Socket.io)
 
-# 5. Cresits
+# 5. Credits
 1. [Pak Hilmy](https://github.com/hilmiat) sebagai Dosen Mata Kuliah Pemrograman Sistem dan Jaringan
 2. [Tuts+](https://code.tutsplus.com/tutorials/real-time-chat-with-nodejs-socketio-and-expressjs--net-31708)
 3. [Code Course](https://www.youtube.com/playlist?list=PLfdtiltiRHWHZh8C2G0xNRbcf0uyYzzK_)
